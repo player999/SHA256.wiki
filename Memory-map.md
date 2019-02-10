@@ -26,8 +26,14 @@
 | 0x0000005C | Result 6         |  
 | 0x00000060 | Result 7         |  
 
+## Control register
 
-
+| Bits   | Description      |
+|--------|------------------|
+|31:3    | Reserved         |
+|2       | Ready            |
+|1       | Start            |
+|0       | Init             |
 
 
 
